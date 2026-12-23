@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-23",
+ "span": "Work found December 14–23",
+ "lead": {
+  "title": "An orienteering map you read with your fingers",
+  "byline": "Gregorio Pisaneschi · Bologna",
+  "what": "An open-source program turns an existing map PDF into a 3D-printable plate: three heights, six textures, Braille, a compass rose. Blind readers in Bologna commented on it as it developed. There is no measured usability study yet.",
+  "why": "Every colour had to become a texture. It is a full translation of one symbol system into another sense, with the design rules written down.",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/html/2612.32577"
+   },
+   {
+    "label": "Abstract and PDF",
+    "url": "https://arxiv.org/abs/2612.32577"
+   }
+  ],
+  "image": {
+   "file": "plate.jpg",
+   "alt": "Rendered tactile map plate with Braille title, textured roads, dotted gardens and raised trees",
+   "credit": "Pisaneschi, CC BY-NC-SA 4.0"
+  }
+ },
+ "nontraditional": [
+  {
+   "title": "Hydrocracy: a map where rivers draw the borders",
+   "byline": "Perrin Remonté · new version posted December 20 · link goes to an interview about the project",
+   "what": "A fictional political map. Administrative regions vanish and river basins become the units of government.",
+   "why": "A map can be an argument instead of a record. Fictional cartography gives you a way to visualize a proposal, not just a dataset, using every convention that makes real maps believable.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://victorcoutard.substack.com/p/cards-on-the-table-a-conversation"
+    },
+    {
+     "label": "The map itself, on LinkedIn",
+     "url": "https://www.linkedin.com/posts/perrin-remont%C3%A9-b782a792_et-si-les-rivi%C3%A8res-faisaient-loi-et-ugcPost-7540352912728694784-5FE5/"
+    }
+   ]
+  },
+  {
+   "title": "What ADHD feels like, as an interactive",
+   "byline": "The Straits Times · December 16 · found through Data Vis Dispatch",
+   "what": "An interactive graphic that simulates the experience of ADHD for the reader.",
+   "why": "Most charts show how many people have a condition. This one uses interaction itself as the encoding, which is hard to do with a bar chart and hard to forget.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html"
+    }
+   ]
+  },
+  {
+   "title": "The Cold War, fought in atlas plates",
+   "byline": "Attila Bátorfy, Cabinet of Infographic Curiosities · December 14",
+   "what": "Two rival surveys of Antarctica from the 1960s: a 19-volume American folio series, and a Soviet atlas with about 130 large-format pages of maps and diagrams.",
+   "why": "Two teams, one continent, the same decade. It is close to a natural experiment in how house style shapes scientific graphics.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://attilabatorfy.substack.com/p/a-wonderful-graphic-survey-of-the"
+    }
+   ]
+  }
+ ],
+ "research": [
+  {
+   "title": "MapFlâneur: wandering a city by touch and sound",
+   "byline": "Yichun Zhao, Miguel Nacenta, Tait Hoyem, Shaun Kane · CHI 2027",
+   "what": "A map for blind and low-vision people that joins a bird’s-eye mode with a walk-around mode, through touch, layered audio and auditory icons. Twenty-two people took part in the study.",
+   "why": "“Overview first, then details” is usually taught as a visual idea. Here it works without vision, which suggests it was about spatial thinking all along.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2612.32368"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2612.32368"
+    }
+   ],
+   "image": {
+    "file": "flaneur.jpg",
+    "alt": "Street map with two orange landmarks, from the MapFlâneur paper",
+    "credit": "Zhao et al., CC BY 4.0, cropped"
+   }
+  },
+  {
+   "title": "A nucleus drawn as a double helix",
+   "byline": "Ninel Nica, Emilian Nica · filed under nuclear theory",
+   "what": "Rotational states of ytterbium-170 are usually drawn as ladders of energy levels. The authors rearrange them along two intertwined helices and call the result a cartography of nuclear rotation.",
+   "why": "No vis venue would have shown you this. Physicists are inventing a new layout for a chart type their field has long relied on, and claiming the layout exposes structure. That claim deserves vis people’s attention.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2612.25512"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2612.25512"
+    }
+   ]
+  },
+  {
+   "title": "BioSET: UpSet plots meet terabytes of tissue",
+   "byline": "Chahat Kalsi and 14 co-authors · PacificVis 2027, TVCG track",
+   "what": "Set plots summarize which protein markers occur together, then cues inside the 3D volume lead you to the places where they do. Labels are drawn into the scene.",
+   "why": "It ties an abstract chart directly to physical space. The text labels living inside the volume are worth a look for anyone who cares about words in visualization.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2612.35829"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2612.35829"
+    }
+   ]
+  }
+ ],
+ "adjacent": {
+  "title": "Pen flourishing in medieval manuscripts",
+  "what": "Scribes decorated initials with fine red and blue penwork: loops, combs and trailing lines down the margin. Small habits in the strokes can separate one group of decorators from another. A new tool, FlourishFinder, searches manuscript scans for matching motifs, with experts correcting it as they go.",
+  "why": "Ornament carries information about who made it. Compare that with how vis treats decoration as noise. It is also a working example of searching by visual style, not by keyword.",
+  "links": [
+   {
+    "label": "The FlourishFinder paper",
+    "url": "https://arxiv.org/html/2612.23094"
+   },
+   {
+    "label": "Abstract and PDF",
+    "url": "https://arxiv.org/abs/2612.23094"
+   }
+  ],
+  "image": {
+   "file": "flourish.jpg",
+   "alt": "Blue medieval initial D with fine red pen flourishing",
+   "credit": "Kibler et al., CC BY-SA 4.0, cropped"
+  }
+ },
+ "data": [
+  {
+   "title": "OverWatts: the world’s energy system on one map",
+   "byline": "Maker not named on the site · undated, suggested by Richard",
+   "what": "Power plants, pipelines, grids, mines and data centres in 199 countries, with live tanker traffic and eight shipping chokepoints. Each asset has its own page.",
+   "why": "A reference atlas on this scale used to need an agency. The design problem moves from drawing the map to helping people find a question to ask it.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://www.overwatts.com/"
+    }
+   ]
+  },
+  {
+   "title": "An advent calendar of good news",
+   "byline": "Anne-Marie Dufour · one a day through December",
+   "what": "A small data story each day about something improving. Day 20 looks at large fossil-fuel electricity producers shifting to cleaner sources.",
+   "why": "The calendar is the interface. One chart a day, with a door to open, is a pacing device that dashboards never think to use.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://advent-2026.annemariedufour.com/day/20"
+    }
+   ]
+  }
+ ],
+ "books": [
+  {
+   "title": "Electricity and Maps: Before Computers, There Were Currents and Coils",
+   "byline": "Mark Monmonier · Bar Scale Press",
+   "what": "The electrical and mechanical machinery behind maps, before software."
+  },
+  {
+   "title": "Atlas subjectif du monde: Convaincre par la carte",
+   "byline": "P. J. Mode · Gallimard, in French",
+   "what": "Maps made to persuade, from the collector behind Cornell’s persuasive cartography collection."
+  },
+  {
+   "title": "A Globe Maker’s Model Book from Florence",
+   "byline": "Elly Dekker and Kristen Lippincott · Albireo",
+   "what": "How globes were produced in fifteenth-century Italy: a technical manual for a 3D display."
+  },
+  {
+   "title": "A Pageant of Spectacles: Chromolithography in America",
+   "byline": "Matthew Edney · Osher Map Library",
+   "what": "Exhibition catalogue on the arrival of mass colour printing."
+  },
+  {
+   "title": "History of Information Graphics, new edition",
+   "byline": "TASCHEN · listed for December 19",
+   "what": "About 400 examples from the Middle Ages to the digital era."
+  }
+ ],
+ "blog": null,
+ "book_sources": [
+  {
+   "label": "Matthew Edney’s map history list",
+   "url": "https://www.mappingasprocess.net/blog/2026/12/14/map-history-books-of-2026-and-some-others"
+  },
+  {
+   "label": "The Map Room",
+   "url": "https://www.maproomblog.com/2026/11/a-book-roundup-november-2026/"
+  },
+  {
+   "label": "TASCHEN",
+   "url": "https://www.taschen.com/en/books/graphic-design/43478/history-of-information-graphics/"
+  }
+ ]
+}

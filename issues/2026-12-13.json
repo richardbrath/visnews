@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-13",
+ "span": "Work found November 30–December 13",
+ "lead": null,
+ "nontraditional": [
+  {
+   "title": "Data you can stroke: The Data at Hand",
+   "byline": "Mills College Art Museum, Oakland · closed December 6 · link goes to a review",
+   "what": "In Soft City, tufted wool maps of Boston neighbourhoods use yarn colour for land use and tuft height for population density. Nathalie Miebach turns Hurricane Maria’s wind and rain into umbrellas, chairs and paper boats.",
+   "why": "Height you can feel is a real quantitative channel, and wool makes it inviting. Craft gives vis materials with associations that pixels lack.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://www.squarecylinder.com/2026/10/the-data-at-hand-physicalizations-of-earth-and-space/"
+    }
+   ]
+  },
+  {
+   "title": "Words of maybe, measured",
+   "byline": "Amanda Shendruk, Not-Ship · December 10",
+   "what": "What do people mean by “likely”? In a survey of 1,573 British adults, scores ran from about 5 to 9 out of 10. The piece traces the problem back to a 1951 CIA estimate.",
+   "why": "The word is the uncertain data point. If a label can mean 50% or 90%, text in a visualization needs as much care as the marks. Printing the number beside the word helped most.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://www.not-ship.com/the-surprisingly-serious-business-of-maybe/"
+    }
+   ]
+  },
+  {
+   "title": "Sand that draws sound",
+   "byline": "Michael Friendly · December 1",
+   "what": "Ernst Chladni’s 1787 vibration figures, made by sand settling on a vibrating plate, presented as an ancestor of data sonification.",
+   "why": "The phenomenon plots itself. No axis, no encoding choices, no designer: a useful counter-example when defining what a visualization is.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://bsky.app/profile/datavisfriendly.bsky.social/post/3n3l2njgmll2t"
+    }
+   ]
+  },
+  {
+   "title": "Dear Santa: 52,109 letters",
+   "byline": "Russell Samora and Shelly Tan, The Pudding · December",
+   "what": "An essay on letters mailed to the North Pole in 2025, keeping the scanned handwriting, doodles and spelling mistakes beside the counts.",
+   "why": "The raw material stays in view. You read the aggregate and the child in the same glance, which a chart of wish categories would have flattened.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://pudding.cool/2026/12/santa/"
+    }
+   ]
+  }
+ ],
+ "research": [
+  {
+   "title": "GraphSets: sets drawn like a circuit board",
+   "byline": "Steven van den Broek, Wouter Meulemans, Bettina Speckmann · filed under computational geometry",
+   "what": "Overlapping sets become coloured tracks routed at right angles between items. It is assembled from standard graph-drawing parts, and the authors report it often beats slower methods.",
+   "why": "Venn diagrams collapse after a few sets. This looks like a transit map or a circuit, two forms people already know how to trace with a finger.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2612.12954"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2612.12954"
+    }
+   ],
+   "image": {
+    "file": "graphsets.jpg",
+    "alt": "Dense right-angled network of parallel coloured tracks",
+    "credit": "van den Broek et al., CC BY 4.0, cropped"
+   }
+  },
+  {
+   "title": "Networks that leave one side and return on the other",
+   "byline": "Jacob Miller, Timo Brand, Sebastian Damrich, Stephen Kobourov · filed under machine learning",
+   "what": "Graphs laid out on a flat torus: lines that exit at the right re-enter at the left. The method also adjusts the size and slant of the torus to suit the data.",
+   "why": "We rarely question the edges of the page. Remove them and there is no centre or periphery, so the hairball loses its false hierarchy.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2612.16877"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2612.16877"
+    }
+   ],
+   "image": {
+    "file": "torus.jpg",
+    "alt": "Heat-coloured network drawing that wraps around its edges",
+    "credit": "Miller et al., CC BY 4.0, cropped"
+   }
+  },
+  {
+   "title": "Descript: glyphs cut from paintings and sketches",
+   "byline": "Théo Jaunet, Romain Vuillemot · Centrale Lyon",
+   "what": "Pull marks out of handmade material, save them as a palette, then bind them to data. Five designers used it to interpret datasets, including a week from Dear Data.",
+   "why": "Personal, hand-drawn vis has been admired but hard to reuse. This treats an artist’s vocabulary of marks as something you can load, as you would a font.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2612.16453"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2612.16453"
+    }
+   ]
+  }
+ ],
+ "adjacent": {
+  "title": "Fold-up architectural drawings",
+  "what": "Okoshi-ezu are Japanese plans with paper walls attached. Stand the walls up and you have a small model of a tea room; fold them down and it stores flat. David Rumsey owns a complete 1930 set of 90 and is turning them into 3D models you can fold and enter on screen.",
+  "why": "Plan, elevation and model in one sheet, with the reader’s hands doing the transition between views. It solves the linked-views problem in paper.",
+  "links": [
+   {
+    "label": "One of Rumsey’s folding models",
+    "url": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~385464~90152041"
+   },
+   {
+    "label": "An original sheet from the set, folded flat",
+    "url": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~385269~90151204"
+   },
+   {
+    "label": "Andrew Barrie’s essay on their thinness (PDF)",
+    "url": "https://interstices.ac.nz/index.php/Interstices/article/download/381/380/"
+   },
+   {
+    "label": "Short definition",
+    "url": "https://projects.mcah.columbia.edu/jaanus/record/okoshiezu"
+   }
+  ]
+ },
+ "data": [
+  {
+   "title": "Places, renamed",
+   "byline": "Jon Keegan, Beautiful Public Data · December 7",
+   "what": "An interactive map of about 38,000 US places and their former names, with scans of the government decision cards and old topographic sheets.",
+   "why": "The label is the data. Name changes record politics and prejudice, and most maps show only the latest layer.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://www.beautifulpublicdata.com/places-renamed/"
+    }
+   ]
+  },
+  {
+   "title": "Bucharest’s Traffic Jam",
+   "byline": "Studio Interrobang · November 30",
+   "what": "A hand-drawn scrolling story about what 1.35 million cars cost a city in space, time, air and noise. The data can be downloaded.",
+   "why": "Drawing by hand makes a civic complaint feel personal, while the open data keeps it honest. You can have both.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://cars.interrobang.ro/"
+    }
+   ]
+  }
+ ],
+ "books": [],
+ "blog": {
+  "title": "AI collusion! … or errors? or differentiation?",
+  "url": "https://richardbrath.wordpress.com/2026/12/10/ai-collusion-or-errors-or-differentiation/",
+  "date": "December 10"
+ }
+}

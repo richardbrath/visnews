@@ -1,5 +1,5 @@
 """Check every issue.  python3 check.py          content rules
-                       python3 check.py --links  also open each link in the newest issue"""
+                       python3 check.py --links  also open each link in the newest four issues"""
 import json,sys,urllib.request,urllib.error
 from pathlib import Path
 R=Path(__file__).parent;bad=[];seen={}
@@ -24,7 +24,7 @@ for p in files:
     i=x.get('image')
     if i and not(i.get('credit') and i.get('alt') and (R/'docs/img'/i['file']).exists()): say(f'"{t}" image lacks a file, credit or alt text')
 if '--links' in sys.argv and files:
-  o=json.loads(files[-1].read_text())
+  o=[json.loads(p.read_text()) for p in files[-4:]]
   def walk(v):
     if isinstance(v,dict):
       if 'url' in v: yield v['url']

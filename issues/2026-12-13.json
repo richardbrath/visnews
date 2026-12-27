@@ -22,16 +22,8 @@
    "why": "Paper slows an invisible process to human speed. Doing the arithmetic yourself may explain more than any animated diagram of a neural network.",
    "links": [
     {
-     "label": "Paper",
-     "url": "https://arxiv.org/html/2612.17593"
-    },
-    {
      "label": "Abstract and PDF",
      "url": "https://arxiv.org/abs/2612.17593"
-    },
-    {
-     "label": "Worksheets",
-     "url": "https://github.com/graphanalytics/next-word-lab/"
     }
    ]
   }

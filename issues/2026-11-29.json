@@ -56,10 +56,6 @@
    "why": "Computer graphics gives every line the same dead weight. Artists get category, mood and form out of one stroke. This shows how much of that we leave unused.",
    "links": [
     {
-     "label": "Paper",
-     "url": "https://arxiv.org/html/2611.20190"
-    },
-    {
      "label": "Abstract and PDF",
      "url": "https://arxiv.org/abs/2611.20190"
     }
@@ -87,10 +83,6 @@
    "what": "When you judge one circle in a crowd, the crowd bends your answer. Know beforehand which circle matters and your estimate tends to push away from the average. Without that cue, it drifts toward the average.",
    "why": "Highlighting a mark does more than draw the eye. It can flip the direction of the reader’s error. Relevant to every bubble chart.",
    "links": [
-    {
-     "label": "Paper",
-     "url": "https://arxiv.org/html/2611.22885"
-    },
     {
      "label": "Abstract and PDF",
      "url": "https://arxiv.org/abs/2611.22885"

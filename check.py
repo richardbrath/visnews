@@ -10,7 +10,7 @@ for p in files:
   xs=([o['lead']] if o.get('lead') else [])+o['nontraditional']+o['research']+[o['adjacent']]+o['data']
   if not 3<=len(o['research'])+0<=7: say('research should have 3 to 7 papers')
   if len(o['adjacent']['links'])<2: say('adjacent field needs at least 2 links')
-  if sum(x.get('via')=='datawrapper' for x in xs)>1: say('more than one item came through Datawrapper')
+  if sum(x.get('via')=='datawrapper' and not x.get('editor_pick') for x in xs)>1: say('more than one item came through Datawrapper')
   for x in xs:
     t=x['title']
     for k in('what','why','links'):

@@ -39,6 +39,20 @@
     }
    ],
    "via": "datawrapper"
+  },
+  {
+   "title": "What ADHD feels like, as an interactive",
+   "byline": "The Straits Times · December 16 · found through Data Vis Dispatch",
+   "what": "An interactive graphic that simulates the experience of ADHD for the reader.",
+   "why": "Most charts show how many people have a condition. This one uses interaction itself as the encoding, which is hard to do with a bar chart and hard to forget.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html"
+    }
+   ],
+   "via": "datawrapper",
+   "editor_pick": true
   }
  ],
  "research": [

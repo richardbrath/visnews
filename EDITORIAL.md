@@ -13,6 +13,10 @@ A weekly log of novel data visualization, edited by Richard Brath. The aim is to
 - Before finishing, compare the draft with the Dispatch posts for the same weeks. Mark the one permitted item with `"via": "datawrapper"` and credit the Dispatch in its byline. Replace any others.
 - The same courtesy applies to any other curator: never lift more than one or two finds from one roundup.
 
+- Go to the makers first. Check places such as The Pudding, studios, museums and personal sites directly, not only roundups.
+- Only Richard can go over these limits, by asking for an item. Mark it `"editor_pick": true`. Never set this without his request.
+- Ran once, then dropped; do not run again: Antarctic atlases (Bátorfy), advent calendar of good news (Dufour), Words of maybe (Not-Ship), Chladni sand figures (Friendly), Places renamed (Beautiful Public Data), Bucharest's Traffic Jam (Interrobang).
+
 ## Sections
 | Key | What goes in |
 |---|---|

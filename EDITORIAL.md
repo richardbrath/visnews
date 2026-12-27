@@ -14,6 +14,11 @@ A weekly log of novel data visualization, edited by Richard Brath. The aim is to
 - The same courtesy applies to any other curator: never lift more than one or two finds from one roundup.
 
 - Go to the makers first. Check places such as The Pudding, studios, museums and personal sites directly, not only roundups.
+- Weekly standing check: the David Rumsey Map Collection. Look for new diagrams, statistical atlases, globes, paper models, pictorial maps and 3D versions, not only maps.
+  - Start with the posts from @DavidRumseyMaps on https://www.davidrumsey.com/ (use WebFetch; the shell cannot reach the site). They carry month and day but often no year, so confirm the date.
+  - Then "View Maps Recently Added": https://www.davidrumsey.com/luna/servlet/s/4eeq7o. This viewer may block automated reading. If so, search for the item by name and ask Richard to click the link.
+  - The site's blog is updated rarely. Include something only when it is worth a place, at most one or two items per issue. Say in the review note what was checked, even if nothing was used.
+  - The folding tea rooms ran on December 13, 2026. Do not repeat them without real news.
 - Only Richard can go over these limits, by asking for an item. Mark it `"editor_pick": true`. Never set this without his request.
 - Ran once, then dropped; do not run again: Antarctic atlases (Bátorfy), advent calendar of good news (Dufour), Words of maybe (Not-Ship), Chladni sand figures (Friendly), Places renamed (Beautiful Public Data), Bucharest's Traffic Jam (Interrobang).
 

@@ -41,7 +41,7 @@ a{color:inherit;text-decoration-color:#86312A;text-decoration-thickness:1.5px;te
 p,h1,h2,h3,h4,figure{margin:0}h1,h2,h3,h4,button{font-family:Commissioner,"Gill Sans Nova","Gill Sans",sans-serif;color:#263C54;line-height:1.12;text-wrap:balance}
 h1,h2,h3{font-weight:800;text-transform:uppercase}h4{font-weight:600;font-variant-caps:small-caps;font-size:27px;line-height:1.08}h4 a{text-decoration-thickness:1px}
 .w{max-width:1180px;margin:auto;padding-inline:max(16px,4vw)}.by,figcaption,.top p{font:300 14.5px/1.45 "Roboto Slab",Rockwell,serif;color:#5b6c80}
-.top{padding-block:26px 14px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 20px}h1{font-size:clamp(38px,6vw,60px)}h1 a{text-decoration:none}
+.who{margin-left:auto;display:flex;flex-wrap:wrap;gap:0 18px}.who a{color:#263C54}.list{padding-left:0;list-style:none;display:grid;gap:20px;max-width:70ch}.about{display:grid;gap:14px;max-width:62ch;padding-block:32px}.top{padding-block:26px 14px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 20px}h1{font-size:clamp(38px,6vw,60px)}h1 a{text-decoration:none}
 nav{position:sticky;top:0;z-index:2;background:#fffbeb;border-block:1px solid #263C54}nav .w{display:flex;gap:4px 22px;overflow-x:auto}
 nav button{flex:none;font-size:16px;font-weight:600;min-height:46px;padding:3px 0 0;border:0;border-bottom:3px solid transparent;background:none;cursor:pointer}nav button[aria-pressed=true]{border-color:#EE1C25;font-weight:800}
 .issue{padding-block:36px 12px}.issue+.issue{border-top:8px solid #69AE16}.issue>header{padding-bottom:20px}h2{font-size:clamp(27px,3.6vw,38px)}h2 a{text-decoration:none}
@@ -51,7 +51,7 @@ section{display:grid;grid-template-columns:180px minmax(0,1fr);gap:16px 32px;pad
 .why{font:600 17px/1 Commissioner,"Gill Sans",sans-serif;font-variant-caps:small-caps;color:#86312A;margin-right:3px}.more{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:17px}
 .books{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:26px}.books h4{font-size:21px}
 .blog{border-top:1px solid #86312A;padding-block:18px}#older{padding:28px 0;text-align:center}footer{border-top:8px solid #263C54;margin-top:28px;padding-block:24px 40px}footer p{max-width:66ch}[hidden]{display:none!important}
-@media(max-width:820px){section{grid-template-columns:minmax(0,1fr)}}@media(max-width:620px){.lead{grid-template-columns:minmax(0,1fr);gap:18px}.lead img{max-height:320px}}@media(max-width:480px){.pic{grid-template-columns:minmax(0,1fr);gap:12px}}'''
+@media(max-width:820px){section{grid-template-columns:minmax(0,1fr)}}@media(max-width:620px){.who{margin-left:0;width:100%}.lead{grid-template-columns:minmax(0,1fr);gap:18px}.lead img{max-height:320px}}@media(max-width:480px){.pic{grid-template-columns:minmax(0,1fr);gap:12px}}'''
 JS='''{let f='all';const nav=[...document.querySelectorAll('nav button')],main=document.querySelector('main'),old=document.getElementById('older');
 const apply=()=>document.querySelectorAll('.issue').forEach(w=>{let n=0;w.querySelectorAll('[data-k]').forEach(s=>{s.hidden=f!=='all'&&s.dataset.k!==f;n+=!s.hidden});w.hidden=!n});
 nav.forEach(x=>x.addEventListener('click',()=>{f=x.dataset.f;nav.forEach(y=>y.setAttribute('aria-pressed',y===x));apply();if(main.getBoundingClientRect().top<0)main.scrollIntoView();more()}));
@@ -64,24 +64,27 @@ def page(title,body,root,older=None,desc='A weekly log of novel data visualizati
   nav=''.join(f'<button type="button" data-f="{k}" aria-pressed="{"true" if k=="all" else "false"}">{n}</button>' for k,n in [('all','Everything')]+SECT)
   o=f'<p id="older"><a href="{root}issues/{older}.html">Older issues</a></p>' if older else ''
   return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><link rel="alternate" type="application/rss+xml" title="VisNews" href="{root}feed.xml"><style>{faces(root)}{CSS}</style></head><body>
-<div class="w top"><h1><a href="{root or './'}">VisNews</a></h1><p>Novel visualization, wherever it turns up</p></div><nav aria-label="Sections"><div class="w">{nav}</div></nav><main class="w">{body}{o}</main>
+<div class="w top"><h1><a href="{root or './'}">VisNews</a></h1><p>Novel visualization, wherever it turns up</p><p class="who">Edited by <a href="https://richardbrath.wordpress.com">Richard Brath</a> <a href="{root}about.html">About and all issues</a></p></div><nav aria-label="Sections"><div class="w">{nav}</div></nav><main class="w">{body}{o}</main>
 <footer><div class="w"><p>Drafted with AI, edited by <a href="https://richardbrath.wordpress.com">Richard Brath</a>. Pictures appear where the licence allows reuse, credited beside each one. <a href="{root}feed.xml">RSS</a></p></div></footer><script>{JS}</script></body></html>'''
 def main():
   I=[json.loads(p.read_text()) for p in sorted((R/'issues').glob('*.json'),reverse=True)]
   if '--preview' in sys.argv:
-    t=page('VisNews preview',''.join(issue(o,'') for o in I[:2]),'')
+    t=page('VisNews preview',''.join(issue(o,'') for o in I[:4]),'')
     uri=lambda m,b:lambda x:m+base64.b64encode((D/b/x[1]).read_bytes()).decode()
     t=re.sub(r'(?<=src=")img/([^"]+)',uri('data:image/jpeg;base64,','img'),t);t=re.sub(r'(?<=url\()fonts/([^)]+)',uri('data:font/woff2;base64,','fonts'),t)
-    t=re.sub(r'<h2><a [^>]*>(.*?)</a>',r'<h2>\1',t).replace('<a href="./">VisNews</a>','VisNews').replace(' <a href="feed.xml">RSS</a>','')
+    t=re.sub(r'<h2><a [^>]*>(.*?)</a>',r'<h2>\1',t).replace('<a href="./">VisNews</a>','VisNews').replace(' <a href="feed.xml">RSS</a>','').replace(' <a href="about.html">About and all issues</a>','')
     t=t.replace('</title>','</title><meta name="claude:search" content="Preview of a weekly log of novel data visualization: non-traditional work, research, an adjacent field, data sites and books. Readers scroll back through issues or filter by section. Cream page, navy capitals, Garamond text.">',1)
     Path(sys.argv[-1]).write_text(t);return
   ids=[o['date'] for o in I]
   (D/'index.html').write_text(page('VisNews',''.join(issue(o,'') for o in I[:EMBED]),'',ids[EMBED] if len(ids)>EMBED else None))
   for n,o in enumerate(I): (D/'issues'/f'{o["date"]}.html').write_text(page(f'VisNews, {day(o["date"])}',issue(o,'../'),'../',ids[n+1] if n+1<len(I) else None))
+  picks=lambda o:[o['lead']]*bool(o.get('lead'))+o['nontraditional']+o['research']+[o['adjacent']]+o['data']
+  ab='<div class="about"><h2>About</h2><p>VisNews is a weekly log of novel data visualization, from craft, art, science, maps and research. The aim is to show vis people what is happening in the fields next door, and why it matters to them.</p><p>Issues are drafted with AI and edited by <a href="https://richardbrath.wordpress.com">Richard Brath</a>. Pictures appear where the licence allows reuse, credited beside each one. You can also follow by <a href="feed.xml">RSS</a>.</p></div><section><h3>All issues</h3><ul class="list">'+''.join(f'<li><h4><a href="issues/{o["date"]}.html">{day(o["date"])}</a></h4><p>{e("; ".join(x["title"] for x in picks(o)[:4]))}</p></li>' for o in I)+'</ul></section>'
+  t=page('About VisNews',ab,'');(D/'about.html').write_text(re.sub(r'<nav .*?</nav>|<script>.*?</script>|<footer>.*?</footer>','',t,flags=re.S))
   def rss(o):
     d=datetime.datetime.fromisoformat(o['date']);xs=[o['lead']]*bool(o.get('lead'))+o['nontraditional']+o['research']+[o['adjacent']]+o['data'];u=f'{BASE}issues/{o["date"]}.html'
     return f'<item><title>VisNews, {day(o["date"])}</title><link>{u}</link><guid>{u}</guid><pubDate>{d:%a, %d %b %Y} 12:00:00 GMT</pubDate><description>{e("; ".join(x["title"] for x in xs))}</description></item>'
   (D/'feed.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>VisNews</title><link>{BASE}</link><description>A weekly log of novel data visualization</description>{"".join(map(rss,I[:20]))}</channel></rss>')
-  (D/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{BASE}{u}</loc></url>' for u in ['']+[f'issues/{i}.html' for i in ids])+'</urlset>')
+  (D/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{BASE}{u}</loc></url>' for u in ['','about.html']+[f'issues/{i}.html' for i in ids])+'</urlset>')
   (D/'.nojekyll').write_text('');print('built',len(I),'issues')
 main()

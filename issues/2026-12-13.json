@@ -16,38 +16,22 @@
    ]
   },
   {
-   "title": "Words of maybe, measured",
-   "byline": "Amanda Shendruk, Not-Ship · December 10",
-   "what": "What do people mean by “likely”? In a survey of 1,573 British adults, scores ran from about 5 to 9 out of 10. The piece traces the problem back to a 1951 CIA estimate.",
-   "why": "The word is the uncertain data point. If a label can mean 50% or 90%, text in a visualization needs as much care as the marks. Printing the number beside the word helped most.",
+   "title": "A language model you work out with a pencil",
+   "byline": "Vijayaraj Nagarajan, Yingyos Jittayasothorn, Rachel R. Caspi · National Institutes of Health workshop",
+   "what": "Printed worksheets that take you through a tiny language model by hand: mix the inputs, score the next word, update the weights. Scores on core ideas rose after a 110-minute workshop, though only 10 people were compared.",
+   "why": "Paper slows an invisible process to human speed. Doing the arithmetic yourself may explain more than any animated diagram of a neural network.",
    "links": [
     {
-     "label": "Site",
-     "url": "https://www.not-ship.com/the-surprisingly-serious-business-of-maybe/"
-    }
-   ]
-  },
-  {
-   "title": "Sand that draws sound",
-   "byline": "Michael Friendly · December 1",
-   "what": "Ernst Chladni’s 1787 vibration figures, made by sand settling on a vibrating plate, presented as an ancestor of data sonification.",
-   "why": "The phenomenon plots itself. No axis, no encoding choices, no designer: a useful counter-example when defining what a visualization is.",
-   "links": [
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2612.17593"
+    },
     {
-     "label": "Site",
-     "url": "https://bsky.app/profile/datavisfriendly.bsky.social/post/3n3l2njgmll2t"
-    }
-   ]
-  },
-  {
-   "title": "Dear Santa: 52,109 letters",
-   "byline": "Russell Samora and Shelly Tan, The Pudding · December",
-   "what": "An essay on letters mailed to the North Pole in 2025, keeping the scanned handwriting, doodles and spelling mistakes beside the counts.",
-   "why": "The raw material stays in view. You read the aggregate and the child in the same glance, which a chart of wish categories would have flattened.",
-   "links": [
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2612.17593"
+    },
     {
-     "label": "Site",
-     "url": "https://pudding.cool/2026/12/santa/"
+     "label": "Worksheets",
+     "url": "https://github.com/graphanalytics/next-word-lab/"
     }
    ]
   }
@@ -133,30 +117,20 @@
     "label": "Short definition",
     "url": "https://projects.mcah.columbia.edu/jaanus/record/okoshiezu"
    }
-  ]
+  ],
+  "via": "datawrapper",
+  "byline": "Rumsey’s models found through Data Vis Dispatch"
  },
  "data": [
   {
-   "title": "Places, renamed",
-   "byline": "Jon Keegan, Beautiful Public Data · December 7",
-   "what": "An interactive map of about 38,000 US places and their former names, with scans of the government decision cards and old topographic sheets.",
-   "why": "The label is the data. Name changes record politics and prejudice, and most maps show only the latest layer.",
+   "title": "A map of the known web",
+   "byline": "Looz · shared December 3",
+   "what": "An old-style chart of 17,229 apps and tools posted to Hacker News since 2001, with coastlines, sea monsters and a compass rose. Similar projects sit in the same region, and skulls mark crowded niches.",
+   "why": "The fantasy map is a layout with a story built in. Everyone knows how to read a coast, a town and an empty sea, so the clusters need little explaining.",
    "links": [
     {
      "label": "Site",
-     "url": "https://www.beautifulpublicdata.com/places-renamed/"
-    }
-   ]
-  },
-  {
-   "title": "Bucharest’s Traffic Jam",
-   "byline": "Studio Interrobang · November 30",
-   "what": "A hand-drawn scrolling story about what 1.35 million cars cost a city in space, time, air and noise. The data can be downloaded.",
-   "why": "Drawing by hand makes a civic complaint feel personal, while the open data keeps it honest. You can have both.",
-   "links": [
-    {
-     "label": "Site",
-     "url": "https://cars.interrobang.ro/"
+     "url": "https://looz.togoder.click/map.html"
     }
    ]
   }

@@ -8,14 +8,19 @@ A weekly log of novel data visualization, edited by Richard Brath. The aim is to
 - Read recent posts at https://richardbrath.wordpress.com for the interests to match, such as text and typography in visualization.
 - Vary the themes from week to week.
 
+## Sources
+- Do our own searching. VisNews must not mirror Datawrapper's Data Vis Dispatch: at most one item per issue may come through it.
+- Before finishing, compare the draft with the Dispatch posts for the same weeks. Mark the one permitted item with `"via": "datawrapper"` and credit the Dispatch in its byline. Replace any others.
+- The same courtesy applies to any other curator: never lift more than one or two finds from one roundup.
+
 ## Sections
 | Key | What goes in |
 |---|---|
 | `lead` | One item from the week with the strongest picture that may be reused. Use `null` if none. |
-| `nontraditional` | The main section, 3 to 8 items: craft, art, history, simulation, sound, fictional maps |
+| `nontraditional` | The main section, up to 8 items: craft, art, history, simulation, sound, fictional maps |
 | `research` | 3 to 7 papers, any field. Look beyond vis venues and beyond cs.HC. |
 | `adjacent` | One neighbouring field, with what vis can borrow |
-| `data` | 2 to 5 data-driven sites to explore, such as overwatts.com. Not news coverage. |
+| `data` | 1 to 5 data-driven sites to explore, such as overwatts.com. Not news coverage. |
 | `books` | First issue of each month only, about 5. Adjacent books are welcome. Otherwise `[]`. |
 | `blog` | A new post on Richard's blog since the last issue: title, url, date. Otherwise `null`. |
 

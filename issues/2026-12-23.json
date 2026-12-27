@@ -25,7 +25,7 @@
  "nontraditional": [
   {
    "title": "Hydrocracy: a map where rivers draw the borders",
-   "byline": "Perrin Remonté · new version posted December 20 · link goes to an interview about the project",
+   "byline": "Perrin Remonté · new version posted December 20 · found through Data Vis Dispatch",
    "what": "A fictional political map. Administrative regions vanish and river basins become the units of government.",
    "why": "A map can be an argument instead of a record. Fictional cartography gives you a way to visualize a proposal, not just a dataset, using every convention that makes real maps believable.",
    "links": [
@@ -37,31 +37,8 @@
      "label": "The map itself, on LinkedIn",
      "url": "https://www.linkedin.com/posts/perrin-remont%C3%A9-b782a792_et-si-les-rivi%C3%A8res-faisaient-loi-et-ugcPost-7540352912728694784-5FE5/"
     }
-   ]
-  },
-  {
-   "title": "What ADHD feels like, as an interactive",
-   "byline": "The Straits Times · December 16 · found through Data Vis Dispatch",
-   "what": "An interactive graphic that simulates the experience of ADHD for the reader.",
-   "why": "Most charts show how many people have a condition. This one uses interaction itself as the encoding, which is hard to do with a bar chart and hard to forget.",
-   "links": [
-    {
-     "label": "Site",
-     "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html"
-    }
-   ]
-  },
-  {
-   "title": "The Cold War, fought in atlas plates",
-   "byline": "Attila Bátorfy, Cabinet of Infographic Curiosities · December 14",
-   "what": "Two rival surveys of Antarctica from the 1960s: a 19-volume American folio series, and a Soviet atlas with about 130 large-format pages of maps and diagrams.",
-   "why": "Two teams, one continent, the same decade. It is close to a natural experiment in how house style shapes scientific graphics.",
-   "links": [
-    {
-     "label": "Site",
-     "url": "https://attilabatorfy.substack.com/p/a-wonderful-graphic-survey-of-the"
-    }
-   ]
+   ],
+   "via": "datawrapper"
   }
  ],
  "research": [
@@ -153,14 +130,14 @@
    ]
   },
   {
-   "title": "An advent calendar of good news",
-   "byline": "Anne-Marie Dufour · one a day through December",
-   "what": "A small data story each day about something improving. Day 20 looks at large fossil-fuel electricity producers shifting to cleaner sources.",
-   "why": "The calendar is the interface. One chart a day, with a door to open, is a pacing device that dashboards never think to use.",
+   "title": "IPv4 Explorer: every internet address on one map",
+   "byline": "Shared December 14",
+   "what": "All 4.29 billion IPv4 addresses drawn as nested squares. Zoom from huge blocks down to a single address, coloured by the registry that manages it.",
+   "why": "You can switch between two layouts of the same data. One is simple to index. The other, a Hilbert curve, keeps neighbouring addresses side by side. A rare chance to feel what a layout choice does.",
    "links": [
     {
      "label": "Site",
-     "url": "https://advent-2026.annemariedufour.com/day/20"
+     "url": "https://ipv4.dev.sarl"
     }
    ]
   }

@@ -165,32 +165,37 @@
   {
    "title": "Science Illustration",
    "byline": "Anna Escardó, Julius Wiedemann · TASCHEN, October 26",
-   "what": "A large-format history of visual knowledge from the 15th century to today."
+   "what": "A large-format history of visual knowledge from the 15th century to today.",
+   "links": [
+    {
+     "label": "Book",
+     "url": "https://books.google.com/books/about/Science_Illustration_a_History_of_Visual.html?id=ljMN0gEACAAJ"
+    }
+   ]
   },
   {
    "title": "Reading Pictures: A History of Illustration",
    "byline": "D. B. Dowd · Princeton University Press, published in April",
-   "what": "Illustration as part of the act of reading, from scrolls to phone screens, with more than 400 images."
+   "what": "Illustration as part of the act of reading, from scrolls to phone screens, with more than 400 images.",
+   "links": [
+    {
+     "label": "Book",
+     "url": "https://press.princeton.edu/books/hardcover/9780691245683/reading-pictures"
+    }
+   ]
   },
   {
    "title": "Slanted Experimental Type 4.0",
-   "byline": "Slanted Publishers, autumn list",
-   "what": "Typefaces built from unusual concepts and systems, including AI-generated and variable type."
+   "byline": "Slanted Publishers, autumn list · link goes to the catalogue (PDF)",
+   "what": "Typefaces built from unusual concepts and systems, including AI-generated and variable type.",
+   "links": [
+    {
+     "label": "Book",
+     "url": "https://downloads.slanted.de/Slanted_Publishers/Slanted-Publishers-Catalog_26-2_Fall.pdf"
+    }
+   ]
   }
  ],
- "book_sources": [
-  {
-   "label": "Google Books",
-   "url": "https://books.google.com/books/about/Science_Illustration_a_History_of_Visual.html?id=ljMN0gEACAAJ"
-  },
-  {
-   "label": "Princeton University Press",
-   "url": "https://press.princeton.edu/books/hardcover/9780691245683/reading-pictures"
-  },
-  {
-   "label": "Slanted catalogue (PDF)",
-   "url": "https://downloads.slanted.de/Slanted_Publishers/Slanted-Publishers-Catalog_26-2_Fall.pdf"
-  }
- ],
+ "book_sources": [],
  "blog": null
 }

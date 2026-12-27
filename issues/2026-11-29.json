@@ -1,0 +1,145 @@
+{
+ "date": "2026-11-29",
+ "span": "Work from November 16–29 · back issue, compiled in December",
+ "lead": null,
+ "nontraditional": [
+  {
+   "title": "Tempestry: a century of weather in wool",
+   "byline": "Colgate University · Rogers Center, Sherburne, New York · through January",
+   "what": "More than 30 people knitted and crocheted local temperature records going back to 1913. In a tempestry, each row is one day and its colour is that day’s high.",
+   "why": "Every tempestry uses the same yarn colours for the same temperatures, so pieces made by strangers can be compared. That is a shared colour scale, enforced by a yarn list.",
+   "links": [
+    {
+     "label": "News story",
+     "url": "https://www.romesentinel.com/ce/colgate-tempestry-climate-art-exhibition-rogers-center/article_46e24bde-7a29-4164-a83b-bfd08a63ed8b.html"
+    },
+    {
+     "label": "Interview with the founders",
+     "url": "https://www.thisiscolossal.com/interviews/tempestry-project/"
+    },
+    {
+     "label": "Instructions and colour ranges (PDF)",
+     "url": "https://www.tempestryproject.com/wp-content/uploads/2018/09/Tempestry-Instructions.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Music by escalators, and by a goldfish",
+   "byline": "Xiaoyang Meng, Sumio Kobayashi · Sound/Image 2026, University of Greenwich · November 6 to December 7",
+   "what": "City: Open Score turns the movements of escalators in nine regions into mechanical notes. Another work reads a goldfish’s movements and ripples as piano music.",
+   "why": "Both find a score in something never meant as data. Choosing what to record is the first act of design, long before choosing a chart.",
+   "links": [
+    {
+     "label": "Exhibition",
+     "url": "https://www.greenwichunigalleries.co.uk/sound-image-2026/"
+    }
+   ]
+  },
+  {
+   "title": "Emma Kunz: drawings as research tools",
+   "byline": "Hauser & Wirth Somerset · November 7 to April 4, 2027",
+   "what": "Kunz (1892–1963) made intricate geometric drawings that she used as tools for diagnosis and reflection. She thought of herself as a researcher first.",
+   "why": "They have the full grammar of a diagram, with symmetry, density and radiating lines, but no data in our sense. A good test of how much authority the form carries by itself.",
+   "links": [
+    {
+     "label": "Exhibition",
+     "url": "https://www.artrabbit.com/events/emma-kunz"
+    }
+   ]
+  }
+ ],
+ "research": [
+  {
+   "title": "A line is not just a line",
+   "byline": "Francesca Samsel, Daniel F. Keefe, Gregory Abram",
+   "what": "A portfolio of design studies that brings the varied line quality of drawing into 3D views of climate science.",
+   "why": "Computer graphics gives every line the same dead weight. Artists get category, mood and form out of one stroke. This shows how much of that we leave unused.",
+   "links": [
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2611.20190"
+    }
+   ]
+  },
+  {
+   "title": "Reading by gliding",
+   "byline": "Uday Nath Gunda, Arun Raman, Parthasarathy PD",
+   "what": "Nine people identified simple figures on a low-cost vibrating surface. Blind readers were about as accurate as blindfolded sighted readers, but roughly three times faster, using one continuous rhythmic motion.",
+   "why": "Expert touch readers read through movement. A diagonal line tripped people up even when they could see it, so the authors blame the representation, not the resolution.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2611.22614"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2611.22614"
+    }
+   ]
+  },
+  {
+   "title": "The whole warps the parts",
+   "byline": "Jennifer E. Corbett, Brian W. Anthony",
+   "what": "When you judge one circle in a crowd, the crowd bends your answer. Know beforehand which circle matters and your estimate tends to push away from the average. Without that cue, it drifts toward the average.",
+   "why": "Highlighting a mark does more than draw the eye. It can flip the direction of the reader’s error. Relevant to every bubble chart.",
+   "links": [
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2611.22885"
+    }
+   ]
+  },
+  {
+   "title": "Time series in the round",
+   "byline": "Thiyanga S. Talagala",
+   "what": "An R package that wraps years into concentric rings, so the same season lines up across years. It plugs into ggplot2.",
+   "why": "Circular time charts are often dismissed as decoration. Making them a routine layer means they can be tested against a line chart in minutes.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2611.21327"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2611.21327"
+    }
+   ],
+   "image": {
+    "file": "2026-11-29-spiral.jpg",
+    "alt": "Concentric rings in purple and yellow showing values by day, week, month and quarter",
+    "credit": "Talagala, CC BY-NC-SA 4.0, cropped"
+   }
+  }
+ ],
+ "adjacent": {
+  "title": "Dance notation",
+  "what": "For centuries people have tried to write movement down, from Beauchamp-Feuillet notation to Labanotation and Benesh. Each system must put bodies, space, time and effort on a flat page. A recent article looks at these systems as graphic design, not only as dance history.",
+  "why": "Few fields have worked harder at fitting many dimensions into two. Look at how each system decides what to leave out, and who it expects to be able to read it.",
+  "links": [
+   {
+    "label": "Choreo-graphic design, the article",
+    "url": "https://journals.sagepub.com/doi/10.1177/14703572251386429"
+   },
+   {
+    "label": "An exhibition of dance diagrams",
+    "url": "https://www.wosu.org/2025-08-11/from-stage-to-page-exhibit-showcases-high-tech-ways-to-write-down-dance"
+   }
+  ]
+ },
+ "data": [
+  {
+   "title": "Riemann Atlas: a proof as a star map",
+   "byline": "Published on GitHub by longbinlai · shared November 27",
+   "what": "An interactive map of the steps in a very large computer-checked mathematics project. Pick a step to see the earlier results it depends on, with links to papers and code. The maker is not a mathematician and asks for corrections.",
+   "why": "Proofs written for machines are too long for people to read. A dependency map may become the only practical way in, which makes it a visualization problem.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://longbinlai.github.io/riemann-atlas/?lang=en&step=reflection&view=overview"
+    }
+   ]
+  }
+ ],
+ "books": [],
+ "blog": null
+}

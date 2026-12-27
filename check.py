@@ -1,5 +1,5 @@
 """Check every issue.  python3 check.py          content rules
-                       python3 check.py --links  also open each link in the newest issue"""
+                       python3 check.py --links  also open each link in the newest four issues"""
 import json,sys,urllib.request,urllib.error
 from pathlib import Path
 R=Path(__file__).parent;bad=[];seen={}
@@ -10,6 +10,7 @@ for p in files:
   xs=([o['lead']] if o.get('lead') else [])+o['nontraditional']+o['research']+[o['adjacent']]+o['data']
   if not 3<=len(o['research'])+0<=7: say('research should have 3 to 7 papers')
   if len(o['adjacent']['links'])<2: say('adjacent field needs at least 2 links')
+  if sum(x.get('via')=='datawrapper' and not x.get('editor_pick') for x in xs)>1: say('more than one item came through Datawrapper')
   for x in xs:
     t=x['title']
     for k in('what','why','links'):
@@ -23,7 +24,7 @@ for p in files:
     i=x.get('image')
     if i and not(i.get('credit') and i.get('alt') and (R/'docs/img'/i['file']).exists()): say(f'"{t}" image lacks a file, credit or alt text')
 if '--links' in sys.argv and files:
-  o=json.loads(files[-1].read_text())
+  o=[json.loads(p.read_text()) for p in files[-4:]]
   def walk(v):
     if isinstance(v,dict):
       if 'url' in v: yield v['url']

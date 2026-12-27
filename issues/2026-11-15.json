@@ -1,0 +1,196 @@
+{
+ "date": "2026-11-15",
+ "span": "Work from November 1–15 · back issue, compiled in December",
+ "lead": {
+  "title": "Counting solutions, one colour per answer",
+  "byline": "Taylor Brysiewicz, Noah Vale · filed under algebraic geometry",
+  "what": "A set of equations about coupled oscillators can have many real solutions or none, depending on its settings. Each point here is one choice of settings, and its colour is the number of solutions. The software spends its effort where the count changes, which sharpens the edges.",
+  "why": "Nobody designed this mandala. A simple categorical colour map found it in the algebra. The method carries over to any slow function: sample where the picture is changing, not on an even grid.",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/html/2611.10131"
+   },
+   {
+    "label": "Abstract and PDF",
+    "url": "https://arxiv.org/abs/2611.10131"
+   }
+  ],
+  "image": {
+   "file": "2026-11-15-solutions.jpg",
+   "alt": "Concentric many-pointed stars in orange, green, pink and maroon on a blue field",
+   "credit": "Brysiewicz and Vale, CC BY 4.0, margins extended"
+  }
+ },
+ "nontraditional": [
+  {
+   "title": "Klimaton: Arctic climate, sung",
+   "byline": "Adnan Softić and Nina Softić · ISEA 2026, Dubai, November 6–15 · link goes to the festival gallery",
+   "what": "An interactive installation that turns Arctic climate records, including data from the MOSAiC expedition, into modulated human voices.",
+   "why": "Most data sonification uses synthesizer tones. A voice brings breath, strain and emotion with it, so the choice of instrument becomes an encoding decision.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://isea-2026.isea-international.org/online-gallery/"
+    }
+   ]
+  },
+  {
+   "title": "Patchbay: play the aircraft overhead",
+   "byline": "Arquimedes Canedo · filed under sound",
+   "what": "Aircraft constantly broadcast their position and altitude. Patchbay wires those signals through 27 kinds of block into music, and each plane sounds as a radar line sweeps over it.",
+   "why": "The radar sweep is the time axis. The paper sorts its data by shape first (continuous, stepped, circular, categorical), a tidy way to think about any mapping, seen or heard.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2611.10973"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2611.10973"
+    }
+   ],
+   "image": {
+    "file": "2026-11-15-radar.jpg",
+    "alt": "Black radar scope with white aircraft dots and a pink sweep line",
+    "credit": "Canedo, CC BY 4.0"
+   }
+  }
+ ],
+ "research": [
+  {
+   "title": "Data visualization influencers",
+   "byline": "Priya Dhawka, Nina Lutz",
+   "what": "A study of 17 creators who make or curate political charts on X. The authors describe how looking like a data expert, and using the look of credible charts, can be used to manufacture propaganda.",
+   "why": "Clean axes and a source line signal trust whether or not they earned it. If good design is the disguise, chart literacy that hunts only for distorted axes will miss it.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2611.15042"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2611.15042"
+    }
+   ]
+  },
+  {
+   "title": "Ender: proofs that light up their own logic",
+   "byline": "Hwei-Shin Harriman, Yuchen Jin, Dominik Moritz, Joshua Sunshine",
+   "what": "Step through a geometry proof and the diagram and the text update together, showing what each step relies on. In a study with 12 secondary students, Ender users did significantly better at finding and fixing logical errors.",
+   "why": "It visualizes the state of an argument, not a quantity. Linking words to marks, step by step, would suit any chart that comes with an explanation.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2611.13368"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2611.13368"
+    }
+   ],
+   "image": {
+    "file": "2026-11-15-ender.jpg",
+    "alt": "Parallelogram split into two triangles with congruence marks",
+    "credit": "Harriman et al., CC BY 4.0, cropped"
+   }
+  },
+  {
+   "title": "Feeling a 3D shape on a flat surface",
+   "byline": "MacKenzie C. Harnett, Rebecca F. Friesen",
+   "what": "Two ways to put depth on a flat touch display: one height map, or a stack of slices felt one after another. People could rebuild the 3D models accurately from either.",
+   "why": "Slices versus surface is a familiar debate in volume visualization. Here is evidence from fingertips, where occlusion works very differently.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2611.14389"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2611.14389"
+    }
+   ]
+  },
+  {
+   "title": "A portrait you watch being drawn",
+   "byline": "Vinod Rajpurohit",
+   "what": "A machine studio that draws your portrait over 44 seconds, as a file that can be replayed exactly. The author also reports a bug in an earlier version: it read dark skin as blank paper and kept less of the face.",
+   "why": "A sharp lesson in how a harmless-looking default, “what counts as background”, can erase people. Any threshold in a visualization pipeline deserves the same check.",
+   "links": [
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2611.08994"
+    }
+   ]
+  }
+ ],
+ "adjacent": {
+  "title": "Phase diagrams, from materials science",
+  "what": "A phase diagram shows which form a mixture takes at each temperature and composition. Metallurgists have used them for well over a century, mostly as printed figures. GibbScope recalculates a whole diagram in the browser in a fraction of a second, so you can change the assumptions and watch the boundaries move.",
+  "why": "It is a map of regions, where the borders are the story. Letting readers push on the model behind a chart, and compare rival versions on top of each other, is rare in our field.",
+  "links": [
+   {
+    "label": "Try GibbScope",
+    "url": "https://gibbscope.github.io"
+   },
+   {
+    "label": "The paper",
+    "url": "https://arxiv.org/html/2611.12616"
+   },
+   {
+    "label": "Abstract and PDF",
+    "url": "https://arxiv.org/abs/2611.12616"
+   }
+  ]
+ },
+ "data": [
+  {
+   "title": "Wavy Grainy: the sea, live",
+   "byline": "Annemarie Duff · shown at ISEA 2026",
+   "what": "A generative animation with ambient sound, driven by live wave heights and wind speeds from beaches.",
+   "why": "Ambient displays trade precision for presence. You could leave this running all day, which nobody does with a dashboard.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://live.wavygrainy.io"
+    },
+    {
+     "label": "In the ISEA gallery",
+     "url": "https://isea-2026.isea-international.org/online-gallery/"
+    }
+   ]
+  }
+ ],
+ "books": [
+  {
+   "title": "Science Illustration",
+   "byline": "Anna Escardó, Julius Wiedemann · TASCHEN, October 26",
+   "what": "A large-format history of visual knowledge from the 15th century to today."
+  },
+  {
+   "title": "Reading Pictures: A History of Illustration",
+   "byline": "D. B. Dowd · Princeton University Press, published in April",
+   "what": "Illustration as part of the act of reading, from scrolls to phone screens, with more than 400 images."
+  },
+  {
+   "title": "Slanted Experimental Type 4.0",
+   "byline": "Slanted Publishers, autumn list",
+   "what": "Typefaces built from unusual concepts and systems, including AI-generated and variable type."
+  }
+ ],
+ "book_sources": [
+  {
+   "label": "Google Books",
+   "url": "https://books.google.com/books/about/Science_Illustration_a_History_of_Visual.html?id=ljMN0gEACAAJ"
+  },
+  {
+   "label": "Princeton University Press",
+   "url": "https://press.princeton.edu/books/hardcover/9780691245683/reading-pictures"
+  },
+  {
+   "label": "Slanted catalogue (PDF)",
+   "url": "https://downloads.slanted.de/Slanted_Publishers/Slanted-Publishers-Catalog_26-2_Fall.pdf"
+  }
+ ],
+ "blog": null
+}

@@ -25,7 +25,7 @@ def issue(o,root):
     if not v: continue
     if k=='adjacent': b=item({**v,'adjacent':1},root,'What to borrow')
     elif k=='books':
-      b='<ul class="books">'+''.join(f'<li><h4>{e(t["title"])}</h4><p class="by">{e(t["byline"])}</p><p>{e(t["what"])}</p></li>' for t in v)+'</ul>'
+      b='<ul class="books">'+''.join(f'<li><h4><a href="{e(t["links"][0]["url"])}">{e(t["title"])}</a></h4><p class="by">{e(t["byline"])}</p><p>{e(t["what"])}</p></li>' for t in v)+'</ul>'
       if o.get('book_sources'): b+='<p class="more">Found through: '+' '.join(f'<a href="{e(l["url"])}">{e(l["label"])}</a>' for l in o['book_sources'])+'</p>'
     else: b=''.join(item(x,root) for x in v)
     s+=f'<section data-k="{k}"><h3>{n}</h3><div class="items">{b}</div></section>'

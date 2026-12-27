@@ -25,7 +25,7 @@ A weekly log of novel data visualization, edited by Richard Brath. The aim is to
 | `research` | 3 to 7 papers, any field. Look beyond vis venues and beyond cs.HC. |
 | `adjacent` | One neighbouring field, with what vis can borrow |
 | `data` | 1 to 5 data-driven sites to explore, such as overwatts.com. Not news coverage. |
-| `books` | First issue of each month only, about 5. Adjacent books are welcome. Otherwise `[]`. |
+| `books` | First issue of each month only, about 5. Adjacent books are welcome. Every title links to its own page: the author, publisher or free edition first, a shop last. `book_sources` only credits lists where books were found. Otherwise `[]`. |
 | `blog` | A new post on Richard's blog since the last issue: title, url, date. Otherwise `null`. |
 
 Each item needs `why`: one or two concrete sentences on what a vis person would learn or rethink. It is the most important line on the page. Write plainly, in your own words, and never quote at length.

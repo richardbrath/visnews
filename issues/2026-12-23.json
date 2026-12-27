@@ -160,27 +160,57 @@
   {
    "title": "Electricity and Maps: Before Computers, There Were Currents and Coils",
    "byline": "Mark Monmonier · Bar Scale Press",
-   "what": "The electrical and mechanical machinery behind maps, before software."
+   "what": "The electrical and mechanical machinery behind maps, before software.",
+   "links": [
+    {
+     "label": "Book",
+     "url": "https://www.markmonmonier.com/electricity_and_maps__before_computers__there_were_currents_and_coils.htm"
+    }
+   ]
   },
   {
    "title": "Atlas subjectif du monde: Convaincre par la carte",
    "byline": "P. J. Mode · Gallimard, in French",
-   "what": "Maps made to persuade, from the collector behind Cornell’s persuasive cartography collection."
+   "what": "Maps made to persuade, from the collector behind Cornell’s persuasive cartography collection.",
+   "links": [
+    {
+     "label": "Book",
+     "url": "https://www.gallimard.fr/catalogue/atlas-subjectif-du-monde/9782072902796"
+    }
+   ]
   },
   {
    "title": "A Globe Maker’s Model Book from Florence",
-   "byline": "Elly Dekker and Kristen Lippincott · Albireo",
-   "what": "How globes were produced in fifteenth-century Italy: a technical manual for a 3D display."
+   "byline": "Elly Dekker and Kristen Lippincott · Albireo · link goes to an open-access review",
+   "what": "How globes were produced in fifteenth-century Italy: a technical manual for a 3D display.",
+   "links": [
+    {
+     "label": "Book",
+     "url": "https://reference-global.com/article/10.2478/host-2026-0009"
+    }
+   ]
   },
   {
    "title": "A Pageant of Spectacles: Chromolithography in America",
-   "byline": "Matthew Edney · Osher Map Library",
-   "what": "Exhibition catalogue on the arrival of mass colour printing."
+   "byline": "Matthew Edney · Osher Map Library · free to read online",
+   "what": "Exhibition catalogue on the arrival of mass colour printing.",
+   "links": [
+    {
+     "label": "Book",
+     "url": "https://exhibits.oshermaps.org/pageant-of-spectacles/contents/"
+    }
+   ]
   },
   {
    "title": "History of Information Graphics, new edition",
    "byline": "TASCHEN · listed for December 19",
-   "what": "About 400 examples from the Middle Ages to the digital era."
+   "what": "About 400 examples from the Middle Ages to the digital era.",
+   "links": [
+    {
+     "label": "Book",
+     "url": "https://www.taschen.com/en/books/graphic-design/43478/history-of-information-graphics/"
+    }
+   ]
   }
  ],
  "blog": null,
@@ -192,10 +222,6 @@
   {
    "label": "The Map Room",
    "url": "https://www.maproomblog.com/2026/11/a-book-roundup-november-2026/"
-  },
-  {
-   "label": "TASCHEN",
-   "url": "https://www.taschen.com/en/books/graphic-design/43478/history-of-information-graphics/"
   }
  ]
 }

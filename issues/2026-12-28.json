@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-28",
+ "span": "Work found across December 2026",
+ "lead": null,
+ "nontraditional": [
+  {
+   "title": "A clock with its hours in alphabetical order",
+   "byline": "Built from an edited image by Torsten Martinsen · December 6 · link goes to an article",
+   "what": "The twelve numbers on an IKEA wall clock are rearranged alphabetically by name. Each hand has its own motor, so the hour hand can go to wherever the current hour now sits. The minute and second hands still go round normally.",
+   "why": "Sort order is a design choice, and this shows what a bad one costs. The labels are all correct, but time no longer runs around the dial. Alphabetical bar charts do the same thing more quietly.",
+   "links": [
+    {
+     "label": "Article",
+     "url": "https://hackaday.com/2026/12/06/running-a-clock-alphabetically/"
+    }
+   ]
+  },
+  {
+   "title": "A wristwatch that draws digits with spinning drums",
+   "byline": "Sebastian Kraus · project log, updated in December",
+   "what": "Two small perforated drums turn inside glass tubes, one for hours and one for minutes. LEDs flash through the moving holes for microseconds at a time, and the eye assembles glowing digits. The prototype runs for just under an hour of display time.",
+   "why": "Each digit needs one LED and five holes to make a grid of 35 dots. The rest of the picture is made by motion and by your eye. A useful reminder that a display can be a mechanism, with flaws that give it character.",
+   "links": [
+    {
+     "label": "Project log",
+     "url": "https://hackaday.io/project/207451-atompunk-nipkow-display-wristwatch"
+    },
+    {
+     "label": "Hackaday’s short account",
+     "url": "https://hackaday.com/2026/12/07/our-favorite-atompunk-nipkow-drum-wristwatch/"
+    }
+   ]
+  },
+  {
+   "title": "Data composed to sound beautiful",
+   "byline": "Yuji Ikegaya · filed under neuroscience",
+   "what": "A method that picks pitches for a whole recorded sequence at once, so the chords work together, while keeping every event. It was applied to purchases, city transport, firing neurons, earthquakes and X-rays from space. In a blinded survey of 453 people, 64% found the optimized version more beautiful and 19% chose the other.",
+   "why": "Sonification often maps value to pitch and accepts whatever noise results. Here beauty is something to optimize, with no events dropped. It raises a question for charts too: how much freedom is left once the data is fixed?",
+   "links": [
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2612.00852"
+    }
+   ]
+  }
+ ],
+ "research": [
+  {
+   "title": "Any picture, turned into stitches",
+   "byline": "Rafael Bischof, Liu Zhenyuan, Nicola Spirig, Dominik Stoll, Fábio Porfírio, Bernd Bickel · filed under computer vision",
+   "what": "EmbroiderAnything converts an image into a file an embroidery machine can sew. It treats the picture as a landscape and runs the thread along its contour lines. One setting handled all 988 test images, and seven designs were sewn on a home machine.",
+   "why": "Thread direction is a channel that screens do not have. The contour-line idea could also guide hatching, flow lines or plotter drawings, wherever strokes need to follow form.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2612.17744"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2612.17744"
+    }
+   ]
+  },
+  {
+   "title": "Can the shape of a character date a bronze?",
+   "byline": "Yuhan Shu, Lifeng Han, Ziyi Li, Xiaohu Du, Yinqi Liu · filed under computer vision",
+   "what": "The authors tested 18,448 images of characters from ancient Chinese bronzes, asking whether letterform reveals age beyond what the words already tell you. In ink rubbings it helps a little. In hand tracings it adds nothing. A few simple measures, mostly proportions, do nearly as well as a large vision model.",
+   "why": "A tracing looks like the same data as a rubbing, yet the dating signal is not there. Redrawing is an encoding step that can lose information. It is also a rare case of type proportions treated as evidence.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2612.09105"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2612.09105"
+    }
+   ]
+  },
+  {
+   "title": "The geography inside a language model",
+   "byline": "Yiwei Zhang, Zhangyu Wang, Song Gao · ICLR 2027",
+   "what": "Using 30,000 populated places, the authors probe language models for two kinds of map: position by latitude and longitude, and nesting, such as a town within a region within a country. Both can be recovered from the same internal signals, and models differ in which they favour.",
+   "why": "Cartographers separate space from place, the coordinate from the named container. Finding both inside a model that was trained on text suggests that a map and a tree are two views worth pairing when you visualize what a model knows.",
+   "links": [
+    {
+     "label": "Paper",
+     "url": "https://arxiv.org/html/2612.31962"
+    },
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2612.31962"
+    }
+   ]
+  }
+ ],
+ "adjacent": {
+  "title": "Graphic statics, from structural engineering",
+  "what": "Engineers once worked out the forces in a bridge or roof by drawing. One diagram shows the structure. A second shows its forces, with each line parallel to its partner in the first and its length giving the size of the force. If the force polygon closes, the structure is in balance. The method faded in the twentieth century and has returned as interactive software, now in 3D as well.",
+  "why": "Two linked views where geometry does the arithmetic. Change the force drawing and the structure changes with it, so the chart becomes a design tool. Vis could use more linked views that you can push from either side.",
+  "links": [
+   {
+    "label": "See it: form and force diagrams in 2D and 3D",
+    "url": "https://blockresearchgroup.github.io/compas_3gs/0.5.3/overview/00_graphic_statics.html"
+   },
+   {
+    "label": "Go deeper: Active Statics, eight MIT demonstrations (2003, needs Java)",
+    "url": "https://acg.media.mit.edu/people/simong/statics/data/index.html"
+   }
+  ]
+ },
+ "data": [
+  {
+   "title": "Commuters as a mountain range",
+   "byline": "GeoPanda Maps · found through Maps Mania, December 11",
+   "what": "One workday of a city’s commuters in 3D. In New York, Manhattan rises through the morning as residential areas sink, and a slider moves the clock. London and other cities are included.",
+   "why": "Most commuting maps draw lines between home and work. This one drops the journeys and shows only where people pile up, so a city’s daily rhythm reads as terrain that rises and falls.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://geopandamaps.com/commute/"
+    },
+    {
+     "label": "Maps Mania’s description",
+     "url": "https://googlemapsmania.blogspot.com/2026/12/daily-commuter-mountains.html"
+    }
+   ]
+  },
+  {
+   "title": "UK Pirate Radio: 1,400 unlicensed stations",
+   "byline": "A fan-run archive · December",
+   "what": "British pirate stations from the 1960s to the 2010s, with recordings, a map and a timeline. You can browse London’s pirates along a sideways strip of the FM band, from 88 to 108 MHz.",
+   "why": "The browsing axis is the tuning dial. Listeners found these stations by frequency, so this strip lays them out the way they were experienced. Look for the native axis in your own data before reaching for a list or a map.",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://ukpirateradio.co.uk/"
+    }
+   ]
+  }
+ ],
+ "books": [],
+ "blog": null
+}

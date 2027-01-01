@@ -1,7 +1,27 @@
 {
  "date": "2026-12-28",
  "span": "Work found across December 2026",
- "lead": null,
+ "lead": {
+  "title": "Any picture, turned into stitches",
+  "byline": "Rafael Bischof, Liu Zhenyuan, Nicola Spirig, Dominik Stoll, Fábio Porfírio, Bernd Bickel · filed under computer vision",
+  "what": "EmbroiderAnything converts an image into a file an embroidery machine can sew. It treats the picture as a landscape and runs the thread along its contour lines. One setting handled all 988 test images, and seven designs were sewn on a home machine.",
+  "why": "Thread direction is a channel that screens do not have. The contour-line idea could also guide hatching, flow lines or plotter drawings, wherever strokes need to follow form.",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/html/2612.17744"
+   },
+   {
+    "label": "Abstract and PDF",
+    "url": "https://arxiv.org/abs/2612.17744"
+   }
+  ],
+  "image": {
+   "file": "2026-12-28-embroidery.jpg",
+   "alt": "Mouse’s head made of embroidery stitches in browns and oranges, the threads following the direction of the fur",
+   "credit": "Bischof et al., EmbroiderAnything, CC BY 4.0, resized"
+  }
+ },
  "nontraditional": [
   {
    "title": "A clock with its hours in alphabetical order",
@@ -46,22 +66,6 @@
  ],
  "research": [
   {
-   "title": "Any picture, turned into stitches",
-   "byline": "Rafael Bischof, Liu Zhenyuan, Nicola Spirig, Dominik Stoll, Fábio Porfírio, Bernd Bickel · filed under computer vision",
-   "what": "EmbroiderAnything converts an image into a file an embroidery machine can sew. It treats the picture as a landscape and runs the thread along its contour lines. One setting handled all 988 test images, and seven designs were sewn on a home machine.",
-   "why": "Thread direction is a channel that screens do not have. The contour-line idea could also guide hatching, flow lines or plotter drawings, wherever strokes need to follow form.",
-   "links": [
-    {
-     "label": "Paper",
-     "url": "https://arxiv.org/html/2612.17744"
-    },
-    {
-     "label": "Abstract and PDF",
-     "url": "https://arxiv.org/abs/2612.17744"
-    }
-   ]
-  },
-  {
    "title": "Can the shape of a character date a bronze?",
    "byline": "Yuhan Shu, Lifeng Han, Ziyi Li, Xiaohu Du, Yinqi Liu · filed under computer vision",
    "what": "The authors tested 18,448 images of characters from ancient Chinese bronzes, asking whether letterform reveals age beyond what the words already tell you. In ink rubbings it helps a little. In hand tracings it adds nothing. A few simple measures, mostly proportions, do nearly as well as a large vision model.",
@@ -90,6 +94,18 @@
     {
      "label": "Abstract and PDF",
      "url": "https://arxiv.org/abs/2612.31962"
+    }
+   ]
+  },
+  {
+   "title": "The catenary that never won",
+   "byline": "Shkelqim Sherifi · filed under computer graphics",
+   "what": "Arches are famously explained by a hanging chain turned upside down. This study simulated 81 arches with digital springs, then asked which curve fitted each best: catenary, parabola or ellipse. Ellipses won all 36 evenly loaded cases and parabolas the other 45. The catenary was never chosen.",
+   "why": "The name we give a curve is a claim that can be tested. There is a warning too: arches loaded at the centre came out nearly straight-sided, so the winning parabola was only the best of three poor fits. Plot the shape before trusting the label.",
+   "links": [
+    {
+     "label": "Abstract and PDF",
+     "url": "https://arxiv.org/abs/2612.25169"
     }
    ]
   }
